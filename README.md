@@ -1,6 +1,6 @@
 ### Hey, I'm Ossaid 👋
 
-I build software from Karachi. I'm Chief Innovation Officer at [PolicySimAI](https://www.policysimai.co.uk/), a UCL-backed startup that lets governments test a policy on a simulated population before it goes live, and a Software Developer at [ProCheck](https://procheck.io/). Since 2021 I've also co-run [Other Dev](https://www.otherdev.com), a small studio building websites and custom software. I'm finishing a degree in Accounting and Finance at IoBM.
+I build software from Karachi. I'm Chief Technology Officer at [PolicySimAI](https://www.policysimai.co.uk/), a UCL-backed startup that lets governments test a policy on a simulated population before it goes live, and a Software Developer at [ProCheck](https://procheck.io/). Since 2021 I've also co-run [Other Dev](https://www.otherdev.com), a small studio building websites and custom software. I'm finishing a degree in Accounting and Finance at IoBM.
 
 **What I work on:**
 - Web apps and backends: React, TanStack, TypeScript, Go, Python
